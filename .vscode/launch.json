@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - Temporal-Pouch-inventory-slot",
+        "order": 0
+      },
+      "projectName": "Temporal-Pouch-inventory-slot",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dtemporalpouchinventoryslot%%/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - Temporal-Pouch-inventory-slot",
+        "order": 1
+      },
+      "projectName": "Temporal-Pouch-inventory-slot",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dtemporalpouchinventoryslot%%/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - Temporal-Pouch-inventory-slot",
+        "order": 2
+      },
+      "projectName": "Temporal-Pouch-inventory-slot",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dtemporalpouchinventoryslot%%/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - Temporal-Pouch-inventory-slot",
+        "order": 3
+      },
+      "projectName": "Temporal-Pouch-inventory-slot",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/build/moddev/serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dtemporalpouchinventoryslot%%/Users/giorgiomessina/Documents/App_BOT/Minecraft/Temporal-Pouch-inventory-slot/bin/main"
+      ],
+      "cwd": "${workspaceFolder}/run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}
