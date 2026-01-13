@@ -1,0 +1,13 @@
+{
+  "itemGroup.temporalpouchinventoryslot": "Temporal Pouch Mod Tab",
+  "block.temporalpouchinventoryslot.example_block": "Example Block",
+  "item.temporalpouchinventoryslot.example_item": "Example Item",
+
+  "temporalpouchinventoryslot.configuration.title": "Temporal Pouch inventory slot Configs",
+  "temporalpouchinventoryslot.configuration.section.temporalpouchinventoryslot.common.toml": "Temporal Pouch inventory slot Configs",
+  "temporalpouchinventoryslot.configuration.section.temporalpouchinventoryslot.common.toml.title": "Temporal Pouch inventory slot Configs",
+  "temporalpouchinventoryslot.configuration.items": "Item List",
+  "temporalpouchinventoryslot.configuration.logDirtBlock": "Log Dirt Block",
+  "temporalpouchinventoryslot.configuration.magicNumberIntroduction": "Magic Number Text",
+  "temporalpouchinventoryslot.configuration.magicNumber": "Magic Number"
+}
